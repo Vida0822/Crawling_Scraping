@@ -1,0 +1,12 @@
+# f = open("stocks.txt")
+# print(f)
+# f.close()
+
+# with open("stocks.txt", encoding='UTF-8') as f:
+#     data = f.readlines()
+#     print(data)
+
+with open("stocks2.txt", 'w', encoding='UTF-8') as f:
+    # f.write("삼성전자\n")
+    # f.write("하이닉스")
+    f.writelines(["삼성전자\n","하이닉스"])
